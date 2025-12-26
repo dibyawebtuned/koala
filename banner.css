@@ -1,0 +1,46 @@
+/* BANNER SECTION */
+.banner-section {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding: 0;
+}
+
+.banner-section img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+/* MEDIA QUERIES */
+
+/* Large desktops / laptops */
+@media (max-width: 1200px) {
+  .banner-section img {
+    border-radius: 10px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .banner-section img {
+    border-radius: 8px;
+  }
+}
+
+/* Small tablets / large phones */
+@media (max-width: 768px) {
+  .banner-section img {
+    border-radius: 6px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 576px) {
+  .banner-section img {
+    border-radius: 4px;
+  }
+}

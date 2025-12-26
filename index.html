@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kiki Koala Cafe</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- BOOTSTRAP Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- font Awsome  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <!--Google font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="about.css" />
+    <link rel="stylesheet" href="product.css" />
+    <link rel="stylesheet" href="banner.css" />
+    <link rel="stylesheet" href="review.css" />
+    <link rel="stylesheet" href="categories.css" />
+    <link rel="stylesheet" href="gallery.css" />
+    <link rel="stylesheet" href="footer.css" />
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Owl Carousel CSS CDN -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+
+    <!-- Splide CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" />
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet" />
+
+
+
+    <!-- LENIS SMOOTH SCROLL CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+
+
+
+    <!-- Light BOx -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.css">
+
+
+    <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="progress" id="progress"></div>
+
+    <!-- NAVIGATION BAR STARTS HERE -->
+    <header class="main-header shadow-sm bg-white">
+        <!-- NAV BAR -->
+        <nav class="category-bar d-none d-lg-block position-relative">
+            <ul class="nav-links list-unstyled d-flex justify-content-center gap-5 m-0 py-2">
+                <a href="#" class="d-none d-sm-block justify-content-start">
+                    <img src="img/logo2.png" class="logo-lg" />
+                </a>
+                <a href="#" class="d-block d-sm-none justify-content-start">
+                    <img src="img/logo2.png" class="logo-sm" />
+                </a>
+
+                <li><a href="#" class="nav-item active">HOME</a></li>
+
+                <li class="mega-parent" data-menu="mega-kid">
+                    <a href="#" class="nav-item">BABY</a>
+                </li>
+
+                <li class="mega-parent" data-menu="mega-man">
+                    <a href="#" class="nav-item">BOY</a>
+                </li>
+
+                <li class="mega-parent" data-menu="mega-women">
+                    <a href="#" class="nav-item">GIRL</a>
+                </li>
+
+                <li class="mega-parent" data-menu="mega-gifts">
+                    <a href="#" class="nav-item">MENS</a>
+                </li>
+
+                <li class="mega-parent" data-menu="mega-foods">
+                    <a href="#" class="nav-item">LADIES</a>
+                </li>
+
+                <li class="mega-parent" data-menu="mega-napery">
+                    <a href="#" class="nav-item">SOUVENIR</a>
+                </li>
+                <li class="mega-parent" data-menu="mega-napery">
+                    <a href="#" class="nav-item">GIFT</a>
+                </li>
+
+                <button class="btn signin-btn px-4 py-2">Sign In</button>
+            </ul>
+
+            <!-- ALL MEGA MENUS (centered, 90% width) -->
+
+            <!-- KID -->
+            <div id="mega-kid" class="mega-menu">
+                <div class="mega-content">
+                    <div class="row g-4">
+                        <div class="col-3">
+                            <h4 class="mega-title">Boys</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">Tees & Tops</a></li>
+                                <li><a href="#">Pants</a></li>
+                                <li><a href="#">Socks</a></li>
+                                <li><a href="#">Hats</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <h4 class="mega-title">Girls</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">Tees & Tops</a></li>
+                                <li><a href="#">Pants</a></li>
+                                <li><a href="#">Socks</a></li>
+                                <li><a href="#">Accessories</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <h4 class="mega-title">Trend This Week</h4>
+                            <div class="row g-4">
+                                <div class="col-4 product-box">
+                                    <img src="https://images.pexels.com/photos/6441499/pexels-photo-6441499.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                                        class="prod-img" />
+                                    <p class="prod-name">Koala Plush</p>
+                                    <p class="prod-price">$35.00</p>
+                                </div>
+                                <div class="col-4 product-box">
+                                    <img src="https://images.pexels.com/photos/6441499/pexels-photo-6441499.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                                        class="prod-img" />
+                                    <p class="prod-name">Pants</p>
+                                    <p class="prod-price">$35.00</p>
+                                </div>
+                                <div class="col-4 product-box">
+                                    <img src="https://images.pexels.com/photos/6441499/pexels-photo-6441499.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                                        class="prod-img" />
+                                    <p class="prod-name">Koala Plush</p>
+                                    <p class="prod-price">$35.00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAN -->
+            <div id="mega-man" class="mega-menu">
+                <div class="mega-content">
+                    <div class="row g-4">
+                        <div class="col-3">
+                            <h4 class="mega-title">Menswear</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">T-Shirts</a></li>
+                                <li><a href="#">Shirts</a></li>
+                                <li><a href="#">Jeans</a></li>
+                                <li><a href="#">Jackets</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <h4 class="mega-title">Accessories</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">Caps</a></li>
+                                <li><a href="#">Socks</a></li>
+                                <li><a href="#">Scarves</a></li>
+                                <li><a href="#">Bags</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <h4 class="mega-title">Popular Right Now</h4>
+                            <div class="row g-4">
+                                <div class="col-4 product-box">
+                                    <img src="https://images.pexels.com/photos/7697328/pexels-photo-7697328.jpeg"
+                                        class="prod-img" />
+                                    <p class="prod-name">Casual Shirt</p>
+                                    <p class="prod-price">$39.00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- WOMEN -->
+            <div id="mega-women" class="mega-menu">
+                <div class="mega-content">
+                    <div class="row g-4">
+                        <div class="col-3">
+                            <h4 class="mega-title">Women</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">Tees & Tops</a></li>
+                                <li><a href="#">Dresses</a></li>
+                                <li><a href="#">Skirts</a></li>
+                                <li><a href="#">Loungewear</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <h4 class="mega-title">Accessories</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">Hats</a></li>
+                                <li><a href="#">Bags</a></li>
+                                <li><a href="#">Jewellery</a></li>
+                                <li><a href="#">Socks</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <h4 class="mega-title">What People Love</h4>
+                            <div class="row g-4">
+                                <div class="col-4 product-box">
+                                    <img src="https://images.pexels.com/photos/6311696/pexels-photo-6311696.jpeg"
+                                        class="prod-img" />
+                                    <p class="prod-name">Cozy Hoodie</p>
+                                    <p class="prod-price">$49.00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GIFTS -->
+            <div id="mega-gifts" class="mega-menu">
+                <div class="mega-content">
+                    <div class="row g-4">
+                        <div class="col-3">
+                            <h4 class="mega-title">Gift Ideas</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">Kids Gifts</a></li>
+                                <li><a href="#">Plush Toys</a></li>
+                                <li><a href="#">Souvenirs</a></li>
+                                <li><a href="#">Stationery</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <h4 class="mega-title">Occasions</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">Birthdays</a></li>
+                                <li><a href="#">Holidays</a></li>
+                                <li><a href="#">Thank You</a></li>
+                                <li><a href="#">Just Because</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <h4 class="mega-title">Bestselling Gifts</h4>
+                            <div class="row g-4">
+                                <div class="col-4 product-box">
+                                    <img src="https://images.pexels.com/photos/207923/pexels-photo-207923.jpeg"
+                                        class="prod-img" />
+                                    <p class="prod-name">Koala Mug</p>
+                                    <p class="prod-price">$19.00</p>
+                                </div>
+                                <div class="col-4 product-box">
+                                    <img src="https://images.pexels.com/photos/207983/pexels-photo-207983.jpeg"
+                                        class="prod-img" />
+                                    <p class="prod-name">Keyring</p>
+                                    <p class="prod-price">$9.00</p>
+                                </div>
+                                <div class="col-4 product-box">
+                                    <img src="https://images.pexels.com/photos/2647713/pexels-photo-2647713.jpeg"
+                                        class="prod-img" />
+                                    <p class="prod-name">Koala Plush</p>
+                                    <p class="prod-price">$29.00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FOODS & DRINK -->
+            <div id="mega-foods" class="mega-menu">
+                <div class="mega-content">
+                    <div class="row g-4">
+                        <div class="col-3">
+                            <h4 class="mega-title">Hot Drinks</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">Coffee</a></li>
+                                <li><a href="#">Hot Chocolate</a></li>
+                                <li><a href="#">Tea</a></li>
+                                <li><a href="#">Specialty Drinks</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <h4 class="mega-title">Snacks & Desserts</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">Cupcakes</a></li>
+                                <li><a href="#">Cookies</a></li>
+                                <li><a href="#">Cakes</a></li>
+                                <li><a href="#">Pastries</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <h4 class="mega-title">Cafe Favourites</h4>
+                            <div class="row g-4">
+                                <div class="col-4 product-box">
+                                    <img src="https://images.pexels.com/photos/3025495/pexels-photo-3025495.jpeg"
+                                        class="prod-img" />
+                                    <p class="prod-name">Cappuccino</p>
+                                    <p class="prod-price">$5.50</p>
+                                </div>
+                                <div class="col-4 product-box">
+                                    <img src="https://images.pexels.com/photos/3026808/pexels-photo-3026808.jpeg"
+                                        class="prod-img" />
+                                    <p class="prod-name">Cupcake</p>
+                                    <p class="prod-price">$4.00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NAPERY -->
+            <div id="mega-napery" class="mega-menu">
+                <div class="mega-content">
+                    <div class="row g-4">
+                        <div class="col-3">
+                            <h4 class="mega-title">Napery</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">Oven Mitts</a></li>
+                                <li><a href="#">Aprons</a></li>
+                                <li><a href="#">Tea Towels</a></li>
+                                <li><a href="#">Table Runners</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-3">
+                            <h4 class="mega-title">Collections</h4>
+                            <ul class="mega-list">
+                                <li><a href="#">Koala Kitchen</a></li>
+                                <li><a href="#">Floral Prints</a></li>
+                                <li><a href="#">Minimalist</a></li>
+                                <li><a href="#">Seasonal</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <h4 class="mega-title">Popular Napery</h4>
+                            <div class="row g-4">
+                                <div class="col-4 product-box">
+                                    <img src="https://images.pexels.com/photos/3738088/pexels-photo-3738088.jpeg"
+                                        class="prod-img" />
+                                    <p class="prod-name">Tea Towel Set</p>
+                                    <p class="prod-price">$20.00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- MOBILE MENU -->
+        <div id="mobileMenu" class="mobile-menu">
+            <button id="menuClose" class="ms-auto mt-3 me-3"></button>
+
+            <ul class="list-unstyled mt-4 ps-4 pe-4">
+                <li><img src="img/logo.webp" class="logo-lg mb-3" /></li>
+                <li><a href="#" class="mobile-item active">Home</a></li>
+                <li><a href="#" class="mobile-item">Baby</a></li>
+                <li><a href="#" class="mobile-item">Boy</a></li>
+                <li><a href="#" class="mobile-item">Girl</a></li>
+                <li><a href="#" class="mobile-item">Mens</a></li>
+                <li><a href="#" class="mobile-item">Ladies</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- SEARCH BUTTOM BAR -->
+    <div class="top-filter-bar">
+        <!-- Left: Category Button -->
+        <button class="category-btn">
+            <i class="fa-solid fa-grip"></i>
+            New Arrival
+        </button>
+
+        <!-- Middle: Search Bar -->
+        <div class="search-wrapper">
+            <input type="text" placeholder="Search here..." />
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        </div>
+
+        <!-- Right Icon Buttons -->
+        <div class="right-icons">
+            <button class="icon-btn"><i class="fa-regular fa-user"></i></button>
+            <button class="icon-btn"><i class="bi bi-cart4"></i></button>
+
+            <!-- Store Locations -->
+            <button class="store-btn">
+                <i class="bi bi-geo"></i>
+                Store Locations
+            </button>
+        </div>
+
+        <div class="right-section d-flex align-items-center ms-auto gap-4">
+            <button id="menuOpen" class="mobile-toggle btn d-lg-none fs-3">☰</button>
+        </div>
+    </div>
+
+    <script>
+        // Phrase slider
+        const phrases = [
+            "Welcome To Kiki Koala Cafe",
+            "Perfect Gifts for Kids",
+            "Best Price In The Market",
+            "Soft Plushies Await",
+            "Discover Cute Clothing",
+        ];
+
+        let sliderIndex = 0;
+        const sliderText = document.getElementById("sliderText");
+
+        if (sliderText) {
+            setInterval(() => {
+                sliderText.style.opacity = 0;
+                setTimeout(() => {
+                    sliderIndex = (sliderIndex + 1) % phrases.length;
+                    sliderText.textContent = phrases[sliderIndex];
+                    sliderText.style.opacity = 1;
+                }, 300);
+            }, 2500);
+        }
+
+        // Mobile menu toggle
+        const mobileMenu = document.getElementById("mobileMenu");
+        const menuOpen = document.getElementById("menuOpen");
+        const menuClose = document.getElementById("menuClose");
+
+        if (menuOpen && mobileMenu && menuClose) {
+            menuOpen.addEventListener("click", () => mobileMenu.classList.add("show"));
+            menuClose.addEventListener("click", () => mobileMenu.classList.remove("show"));
+        }
+
+        // Mega menu logic
+        const megaParents = document.querySelectorAll(".mega-parent");
+        const megaMenus = document.querySelectorAll(".mega-menu");
+
+        let activeMenu = null;
+        let closeTimeout = null;
+
+        function hideAllMegaMenus() {
+            megaMenus.forEach((menu) => menu.classList.remove("show"));
+            activeMenu = null;
+        }
+
+        megaParents.forEach((parent) => {
+            const menuId = parent.dataset.menu;
+            const menu = document.getElementById(menuId);
+            if (!menu) return;
+
+            parent.addEventListener("mouseenter", () => {
+                clearTimeout(closeTimeout);
+                hideAllMegaMenus();
+                menu.classList.add("show");
+                activeMenu = menu;
+            });
+
+            parent.addEventListener("mouseleave", () => {
+                closeTimeout = setTimeout(() => {
+                    if (!menu.matches(":hover")) {
+                        menu.classList.remove("show");
+                        activeMenu = null;
+                    }
+                }, 120);
+            });
+
+            menu.addEventListener("mouseenter", () => {
+                clearTimeout(closeTimeout);
+            });
+
+            menu.addEventListener("mouseleave", () => {
+                closeTimeout = setTimeout(() => {
+                    menu.classList.remove("show");
+                    activeMenu = null;
+                }, 120);
+            });
+        });
+    </script>
+    <!-- NAVIGATION BAR ENDS HERE -->
+
+    <!-- HERO SECTION STARTS HERE  -->
+    <div class="hero">
+        <!-- <div class="hero-bg">
+            <img src="img/IMG 1.png" alt="">
+        </div> -->
+
+        <div class="hero-bg">
+            <video autoplay muted loop playsinline>
+                <source
+                    src="img/A cute white koala 3D mascot character with pink cheeks, big round ears, and a pastel bow, standing proudly in the middle of the Kiki Koala store, surrounded by colourful baby clothing and plush toys. Final slow pull.mp4"
+                    type="video/mp4" />
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="overlay"></div>
+
+        <div class="hero-content-button">
+            <div class="hero-content">
+                <h2 data-aos="fade-up" data-aos-delay="100">Wrap Your Little One in Koala Cuddles</h2>
+                <p>
+                    Born on the Gold Coast and inspired by Australia’s wildlife, Kiki Koala brings playful prints
+                    and comfy babywear to families everywhere.
+                </p>
+            </div>
+
+            <div class="bottom-section">
+                <div class="box" data-aos="fade-up" data-aos-delay="300">
+                    <a href="menu.html" class="button">
+                        <span class="button__icon-wrapper">
+                            <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                class="button__icon-svg" width="10">
+                                <path
+                                    d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z"
+                                    fill="#213872"></path>
+                            </svg>
+
+                            <svg viewBox="0 0 14 15" fill="none" width="10" xmlns="http://www.w3.org/2000/svg"
+                                class="button__icon-svg button__icon-svg--copy">
+                                <path
+                                    d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z"
+                                    fill="currentColor"></path>
+                            </svg>
+                        </span>
+                        Our Collection
+                    </a>
+                </div>
+                <div class="box" data-aos="fade-up" data-aos-delay="400">
+                    <a href="https://bookings.wowapps.com/make-booking/lagunablubardining" target="_blank"
+                        class="button">
+                        <span class="button__icon-wrapper">
+                            <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                class="button__icon-svg" width="10">
+                                <path
+                                    d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z"
+                                    fill="#213872"></path>
+                            </svg>
+
+                            <svg viewBox="0 0 14 15" fill="none" width="10" xmlns="http://www.w3.org/2000/svg"
+                                class="button__icon-svg button__icon-svg--copy">
+                                <path
+                                    d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z"
+                                    fill="currentColor"></path>
+                            </svg>
+                        </span>
+                        Shop All
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- HERO SECTION ENDS HERE  -->
+
+    <!-- INFINITE CAROUSEL SECTION STARTS HERE  -->
+    <div class="slider">
+        <div class="slide-track" id="slideTrack">
+            <div class="slide"><img src="img/kiki.png" /></div>
+            <div class="slide-txt">
+                <h4>Australian-Designed</h4>
+            </div>
+
+            <div class="slide"><img src="img/kiki 2.png" /></div>
+            <div class="slide-txt">
+                <h4>Baby-Safe Fabrics</h4>
+            </div>
+
+            <div class="slide"><img src="img/kiki 3.png" /></div>
+            <div class="slide-txt">
+                <h4>Perfect for 0–12 Months</h4>
+            </div>
+            <div class="slide"><img src="img/kiki.png" /></div>
+            <div class="slide-txt">
+                <h4>Australian-Designed</h4>
+            </div>
+
+            <div class="slide"><img src="img/kiki 2.png" /></div>
+            <div class="slide-txt">
+                <h4>Baby-Safe Fabrics</h4>
+            </div>
+
+            <div class="slide"><img src="img/kiki 3.png" /></div>
+            <div class="slide-txt">
+                <h4>Perfect for 0–12 Months</h4>
+            </div>
+        </div>
+    </div>
+    <!-- INFINITE CAROUSEL SECTION ENDS HERE  -->
+
+    <!-- ABOUT US SECTION STARTS HERE  -->
+    <!-- <div class="about-container">
+        <div class="about-row row">
+            <div class="col-12 col-lg-6 about-us">
+                <div class="about-us-txt">
+                    <span>About Kiki Koala Café & Babywear</span>
+                    <h2>Koala Kisses, Comfy Stitches</h2>
+                    <p>Kiki Koala started as a themed café and fantasy gift store on the Gold Coast, combining great
+                        coffee, fun waffles and a world of Kiki Koala souvenirs. Families would visit for photos with
+                        Kiki, then leave with arms full of cuddly toys, gifts and cute apparel.</p>
+                    <p>As more and more parents fell in love with our baby pieces, Kiki Koala Babywear became its own
+                        little world – a collection dedicated to the smallest members of the family. Every design is
+                        created in Australia, featuring Kiki and her friends, and brought to life in soft, baby-friendly
+                        fabrics perfect for everyday wear, holiday keepsakes and special gifts.</p>
+                    <p>From this happy little corner, our babywear range was born: soft, practical baby clothing
+                        featuring exclusive Kiki designs and Australian-inspired artwork. Today, families visit our
+                        store – and shop online – to find adorable outfits and baby gifts that feel as special as the
+                        memories they’re made in.</p>
+                </div>
+            </div>
+
+
+            <div class="col-12 col-lg-6">
+                <div class="row about-img-row">
+                    <div class="col-12 ">
+                        <div class="about-img1">
+                            <img src="img/toy 3.jpeg" alt="">
+                        </div>
+                    </div>
+                    <div class="col-6 ">
+                        <div class="about-img2">
+                            <img src="img/toy 8.webp" alt="">
+                        </div>
+                    </div>
+                    <div class="col-6 ">
+                        <div class="about-img3">
+                            <img src="img/toy 7.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div> -->
+    <!-- ABOUT US SECTION ENDS HERE  -->
+
+    <!-- ABOUT US STARTS -->
+    <section class="about-container">
+        <!-- DECORATIVE BACKGROUND IMAGES -->
+        <img src="img/kiki 1.gif" class="about-bg-item butterfly" data-aos="fade-down" data-aos-delay="100" />
+        <!-- <img src="/img//kiki 1.gif" class="about-bg-item leaf-right"> -->
+
+        <div class="container">
+            <div class="about-content">
+                <!-- <div class="about-content-title">Buy with confidence</div> -->
+                <span class="about-content-sub-title" data-aos="fade-up" data-aos-delay="200">About Us</span>
+                <p data-aos="fade-up" data-aos-delay="300">
+                    Kiki Koala Cafe is a welcoming spot that invites walk-ins every day, making it easy to drop by
+                    whenever you're in the mood for a delightful experience. On Sundays, visitors can savor their
+                    drinks while grooving to DJ beats and indulging in delectable dim sum.
+                </p>
+
+                <!-- features -->
+                <div class="features">
+                    <div class="feature-item" data-aos="fade-up" data-aos-delay="400">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>Excellent customer support.</span>
+                    </div>
+                    <div class="feature-item" data-aos="fade-up" data-aos-delay="500">
+                        <i class="fa-solid fa-truck"></i>
+                        <span>Fast shipping with package tracking.</span>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="600">
+                    <a href="#">Learn More</a>
+                </div>
+            </div>
+            <!-- <div class="about-image">
+                <img src="/img/IMG 1.jpg" alt="About Us Image">
+            </div> -->
+            <div class="about-image">
+                <video autoplay muted loop playsinline>
+                    <source
+                        src="img/Golden_hour_outside_a_bright_pink_and_white_Kiki_Koala_Caf____baby_store__The_camera_does_a_slow_cin.mp4"
+                        type="video/mp4" />
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+    <!-- ABOUT US ENDS -->
+
+    <!-- INFINITE CAROUSEL SECTION STARTS HERE  -->
+    <div class="slider second-slider">
+        <div class="slide-track" id="slideTrack">
+            <div class="slide-txt-2">
+                <h4>WEL-COME TO KIKI KOALA</h4>
+            </div>
+
+            <div class="slide-txt-2">
+                <h4>WEL-COME TO KIKI KOALA</h4>
+            </div>
+
+            <div class="slide-txt-2">
+                <h4>WEL-COME TO KIKI KOALA</h4>
+            </div>
+
+            <div class="slide-txt-2">
+                <h4>WEL-COME TO KIKI KOALA</h4>
+            </div>
+
+            <div class="slide-txt-2">
+                <h4>WEL-COME TO KIKI KOALA</h4>
+            </div>
+
+            <div class="slide-txt-2">
+                <h4>WEL-COME TO KIKI KOALA</h4>
+            </div>
+
+            <div class="slide-txt-2">
+                <h4>WEL-COME TO KIKI KOALA</h4>
+            </div>
+
+            <div class="slide-txt-2">
+                <h4>WEL-COME TO KIKI KOALA</h4>
+            </div>
+
+            <div class="slide-txt-2">
+                <h4>WEL-COME TO KIKI KOALA</h4>
+            </div>
+        </div>
+    </div>
+    <!-- INFINITE CAROUSEL SECTION ENDS HERE  -->
+
+    <!-- PRODUCT SHOWCASE SECTION STARTS HERE -->
+    <section class="product-section">
+        <div class="title" data-aos="fade-up">
+            <span>Our Latest Products</span>
+            <h2>Tap a product to see full details, pricing, and options.</h2>
+        </div>
+
+        <!-- <div class="row g-4 mt-4" id="productList"></div> -->
+        <!-- PRODUCT SLIDER -->
+        <div class="swiper productSwiper" data-aos="fade-up" data-aos-delay="200">
+            <div class="swiper-wrapper" id="productList">
+                <!-- JS will inject slider items here -->
+            </div>
+
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
+
+            <!-- Navigation arrows -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </section>
+
+    <!-- PRODUCT DISPLAY MODAL -->
+    <div class="modal fade" id="productModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content product-modal">
+                <button class="btn-close ms-auto mt-2 me-2" data-bs-dismiss="modal"></button>
+
+                <div class="modal-body p-4">
+                    <div class="row modal-body-row g-4">
+                        <!-- Image -->
+                        <div class="col-md-5">
+                            <div class="modal-image-wrap">
+                                <img id="modalProductImage" src="" class="img-fluid" alt="" />
+                            </div>
+                        </div>
+
+                        <!-- Details -->
+                        <div class="col-md-7">
+                            <h3 id="modalProductTitle"></h3>
+                            <p id="modalProductSubtitle" class="small"></p>
+
+                            <h4 class="mt-2" id="modalProductPrice"></h4>
+                            <p id="modalProductDescription" class="text-muted"></p>
+
+                            <div class="mt-3 d-flex gap-2">
+                                <button class="btn btn-outline-dark">Add to Cart</button>
+                                <button class="btn btn-primary-solid">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- PRODUCT SHOWCASE SECTION ENDS HERE -->
+
+    <!-- JS SECTION -->
+    <script>
+        // ========================
+        // PRODUCT DATA
+        // ========================
+        const products = [
+            {
+                name: "Koala Plush",
+                price: "$29.99",
+                short: "Soft, cuddly, and irresistibly charming — your new snuggle buddy.",
+                long: "Bring home the warmth of the Australian outback with this adorable Koala Plush.",
+                image: "img/toy 3.png",
+            },
+
+            {
+                name: "Koala Plush",
+                price: "$29.99",
+                short: "Soft, cuddly, and irresistibly charming — your new snuggle buddy.",
+                long: "Bring home the warmth of the Australian outback with this adorable Koala Plush.",
+                image: "img/toy 7.webp",
+            },
+
+            {
+                name: "Koala Plush",
+                price: "$29.99",
+                short: "Soft, cuddly, and irresistibly charming — your new snuggle buddy.",
+                long: "Bring home the warmth of the Australian outback with this adorable Koala Plush.",
+                image: "img/toy 8.webp",
+            },
+
+            {
+                name: "Koala Plush",
+                price: "$29.99",
+                short: "Soft, cuddly, and irresistibly charming — your new snuggle buddy.",
+                long: "Bring home the warmth of the Australian outback with this adorable Koala Plush.",
+                image: "img/toy 4.png",
+            },
+        ];
+
+        const productList = document.getElementById("productList");
+
+        // ========================
+        // LOAD PRODUCT CARDS
+        // ========================
+        function loadProducts() {
+            products.forEach((p, i) => {
+                const slide = document.createElement("div");
+                slide.className = "swiper-slide";
+
+                slide.innerHTML = `
+        <div class="product-card" data-id="${i}">
+            <div class="product-image-wrap">
+                <img src="${p.image}" alt="${p.name}">
+            </div>
+
+            <div class="product-title">${p.name}</div>
+            <div class="price-tag">${p.price}</div>
+
+            <p class="product-desc">${p.short}</p>
+
+            <div class="product-buttons">
+                <button class="wishlist-btn" data-id="${i}">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <button class="add-cart-btn" data-id="${i}">
+                    Add to cart
+                </button>
+            </div>
+        </div>
+        `;
+
+                document.getElementById("productList").appendChild(slide);
+            });
+        }
+        loadProducts();
+
+        // ========================
+        // MODAL FUNCTIONALITY
+        // ========================
+        let modal = null;
+
+        document.addEventListener("DOMContentLoaded", () => {
+            modal = new bootstrap.Modal(document.getElementById("productModal"));
+        });
+
+        document.addEventListener("click", (e) => {
+            // Prevent modal from opening on heart/cart click
+            if (e.target.classList.contains("add-cart-btn") || e.target.closest(".wishlist-btn")) {
+                e.stopPropagation();
+                return;
+            }
+
+            // Card click → open modal
+            const card = e.target.closest(".product-card");
+            if (!card) return;
+
+            const product = products[card.dataset.id];
+
+            document.getElementById("modalProductImage").src = product.image;
+            document.getElementById("modalProductTitle").textContent = product.name;
+            document.getElementById("modalProductSubtitle").textContent = product.short;
+            document.getElementById("modalProductPrice").textContent = product.price;
+            document.getElementById("modalProductDescription").textContent = product.long;
+
+            modal.show();
+        });
+
+        // ========================
+        // HEART WISHLIST TOGGLE
+        // ========================
+        document.addEventListener("click", (e) => {
+            const heart = e.target.closest(".wishlist-btn");
+            if (heart) heart.classList.toggle("wishlist-active");
+        });
+
+        // ========================
+        // TEMP ADD TO CART LOG
+        // ========================
+        document.addEventListener("click", (e) => {
+            if (e.target.classList.contains("add-cart-btn")) {
+                const id = e.target.dataset.id;
+                console.log("Added to cart:", products[id].name);
+            }
+        });
+    </script>
+
+    <!-- VIDEO SECTION STARTS -->
+    <!-- <div class="container-fluid p-0 video-container">
+        <video autoplay muted loop id="myVideo">
+            <source src="video/Kiki Koala Animation.mp4" type="video/mp4">
+        </video>
+
+        <div class="video-contain d-flex justify-content-center justify-content-md-start">
+
+        </div>
+    </div> -->
+    <!-- VIDEO SECTION ENDS -->
+
+    <!-- BANNER SECTION STARTS -->
+    <section class="container banner-section">
+        <div class="">
+            <img src="img/banner.png" alt="" />
+        </div>
+    </section>
+    <!-- BANNER SECTION ENDS -->
+
+    <!-- CATEGORIES SECTION STARTS -->
+    <section class="categories-section">
+        <!-- DECORATIVE BACKGROUND -->
+        <img src="img/teddy.webp" class="cat-decor star-1" />
+        <img src="img/toy 4.png" class="cat-decor blob-1" />
+        <img src="img/toy 7.webp" class="cat-decor bubble-1" />
+        <img src="img/toy 2.png" class="cat-decor wave-1" />
+        <!-- <img src="img/toy 3.png" class="cat-decor squiggle-1"> -->
+
+        <div class="container">
+            <div class="title" data-aos="fade-up">
+                <span>Our collections</span>
+                <div class="categories-title">CHECK OUR COLLECTION</div>
+            </div>
+
+            <!-- <div class="categories-content"></div> -->
+            <div class="categories-content">
+                <!-- Category Card 1 -->
+                <div class="category-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cat-icon icon-puzzle"><i class="fa-solid fa-puzzle-piece"></i></div>
+                    <div class="categories-title">Puzzles</div>
+                    <!-- <p>Boost creativity & problem-solving with fun puzzle toys.</p> -->
+                </div>
+
+                <!-- Category Card 2 -->
+                <div class="category-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cat-icon icon-car"><i class="fa-solid fa-car"></i></div>
+                    <div class="categories-title">Vehicles</div>
+                    <!-- <p>Cars, trucks & more exciting moving toys for kids.</p> -->
+                </div>
+
+                <!-- Category Card 3 -->
+                <div class="category-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cat-icon icon-paintbrush"><i class="fa-solid fa-paintbrush"></i></div>
+                    <div class="categories-title">Arts & Crafts</div>
+                    <!-- <p>Let kids explore colors, creativity & imagination.</p> -->
+                </div>
+
+                <!-- Category Card 4 -->
+                <div class="category-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="cat-icon icon-robot"><i class="fa-solid fa-robot"></i></div>
+                    <div class="categories-title">Robotics</div>
+                    <!-- <p>Educational robots that spark early STEM learning.</p> -->
+                </div>
+
+                <!-- Category Card 5 -->
+                <div class="category-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="cat-icon icon-basektball"><i class="fa-solid fa-basketball-ball"></i></div>
+                    <div class="categories-title">Outdoor Toys</div>
+                    <!-- <p>Fun outdoor games for active kids.</p> -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- CATEGORIES SECTION ENDS -->
+
+    <!-- REVIEW SECTION START HERE -->
+    <section class="review-section">
+        <div class="container">
+            <div class="review-title-subtitle" data-aos="fade-up">
+                <span>Review</span>
+                <h2 class="review-title">What People Think About Us</h2>
+            </div>
+
+            <!-- SPLIDE STRUCTURE -->
+            <div id="splideTest" class="splide" style="margin-top: 40px">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="img/toy 2.png" alt="" />
+                                </div>
+
+                                <div class="card-content">
+                                    <!-- Ratings -->
+                                    <div class="rating-stars">★★★★★</div>
+                                    <!-- Name -->
+                                    <div class="review-name">John Doe</div>
+                                    <!-- desc -->
+                                    <div class="review-desc">
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam, incidunt
+                                        pariatur at id sapiente earum vero consequatur!
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="splide__slide">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="img/toy 3.png" alt="" />
+                                </div>
+
+                                <div class="card-content">
+                                    <!-- Ratings -->
+                                    <div class="rating-stars">★★★★★</div>
+                                    <!-- Name -->
+                                    <div class="review-name">John Doe</div>
+                                    <!-- desc -->
+                                    <div class="review-desc">
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam, incidunt
+                                        pariatur at id sapiente earum vero consequatur!
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="splide__slide">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="img/toy 4.png" alt="" />
+                                </div>
+
+                                <div class="card-content">
+                                    <!-- Ratings -->
+                                    <div class="rating-stars">★★★★★</div>
+                                    <!-- Name -->
+                                    <div class="review-name">John Doe</div>
+                                    <!-- desc -->
+                                    <div class="review-desc">
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam, incidunt
+                                        pariatur at id sapiente earum vero consequatur!
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="splide__slide">
+                            <div class="card">
+                                <div class="card-image">
+                                    <img src="img/toy 7.webp" alt="" />
+                                </div>
+
+                                <div class="card-content">
+                                    <!-- Ratings -->
+                                    <div class="rating-stars">★★★★★</div>
+                                    <!-- Name -->
+                                    <div class="review-name">John Doe</div>
+                                    <!-- desc -->
+                                    <div class="review-desc">
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam, incidunt
+                                        pariatur at id sapiente earum vero consequatur!
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- <div id="carouselTrack" class="carousel-track row">
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="review-card ">
+                    <h4 class="mb-1">Alice Johnson</h4>
+                    <div class="review-stars mb-2">★★★★★</div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum inventore provident, cum ex
+                        consequatur voluptatem ullam. Officiis blanditiis non repellat explicabo, debitis aspernatur sed
+                        omnis, qui sapiente enim nesciunt excepturi!</p>
+
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="review-card ">
+                    <h4 class="mb-1">Mark Wilson</h4>
+                    <div class="review-stars mb-2">★★★★☆</div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum inventore provident, cum ex
+                        consequatur voluptatem ullam. Officiis blanditiis non repellat explicabo, debitis aspernatur sed
+                        omnis, qui sapiente enim nesciunt excepturi!</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="review-card ">
+                    <h4 class="mb-1">Sophia Lee</h4>
+                    <div class="review-stars mb-2">★★★★★</div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum inventore provident, cum ex
+                        consequatur voluptatem ullam. Officiis blanditiis non repellat explicabo, debitis aspernatur sed
+                        omnis, qui sapiente enim nesciunt excepturi!</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="review-card ">
+                    <h4 class="mb-1">Daniel Smith</h4>
+                    <div class="review-stars mb-2">★★★★☆</div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum inventore provident, cum ex
+                        consequatur voluptatem ullam. Officiis blanditiis non repellat explicabo, debitis aspernatur sed
+                        omnis, qui sapiente enim nesciunt excepturi!</p>
+                </div>
+            </div>
+        </div> -->
+    </section>
+    <!-- REVIEW SECTION ENDS HERE -->
+
+    <!-- BLOG SECTION STARTS -->
+    <div class="blog-section">
+        <div class="blog-title-subtitle" data-aos="fade-up">
+            <span>Our Blog posts</span>
+            <h2 class="blog-title">Our Latest Stories</h2>
+        </div>
+
+        <div class="owl-carousel owl-theme">
+            <div class="item" data-aos="fade-up" data-aos-delay="100">
+                <!-- Image -->
+                <div class="blog-content-img">
+                    <img src="img/catogery gift.png" alt="" />
+                </div>
+
+                <!-- Content -->
+                <div class="blog-card-content">
+                    <div class="blog-card-title-desc">
+                        <div class="blog-card-content-title">The Baby Care Guide</div>
+                        <div>
+                            <p class="blog-card-content-desc">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, molestiae
+                                accusantium!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="blog-card-content-button">
+                        <button>Read More</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item" data-aos="fade-up" data-aos-delay="200">
+                <!-- Image -->
+                <div class="blog-content-img">
+                    <img src="img/IMG 1.jpg" alt="" />
+                </div>
+
+                <!-- Content -->
+                <div class="blog-card-content">
+                    <div class="blog-card-title-desc">
+                        <div class="blog-card-content-title">The Baby Care Guide</div>
+                        <div>
+                            <p class="blog-card-content-desc">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, molestiae
+                                accusantium!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="blog-card-content-button">
+                        <button>Read More</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item" data-aos="fade-up" data-aos-delay="300">
+                <!-- Image -->
+                <div class="blog-content-img">
+                    <img src="img/kiki 1.gif" alt="" />
+                </div>
+
+                <!-- Content -->
+                <div class="blog-card-content">
+                    <div class="blog-card-title-desc">
+                        <div class="blog-card-content-title">The Baby Care Guide</div>
+                        <div>
+                            <p class="blog-card-content-desc">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, molestiae
+                                accusantium!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="blog-card-content-button">
+                        <button>Read More</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item" data-aos="fade-up" data-aos-delay="400">
+                <!-- Image -->
+                <div class="blog-content-img">
+                    <img src="img/kiki 3.png" alt="" />
+                </div>
+
+                <!-- Content -->
+                <div class="blog-card-content">
+                    <div class="blog-card-title-desc">
+                        <div class="blog-card-content-title">The Baby Care Guide</div>
+                        <div>
+                            <p class="blog-card-content-desc">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, molestiae
+                                accusantium!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="blog-card-content-button">
+                        <button>Read More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- BLOG SECTION ENDS -->
+
+    <!-- GALLERY SECTION STARTS -->
+    <!-- GALLERY SECTION STARTS -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="blog-title-subtitle" data-aos="fade-up">
+                <span>Gallery</span>
+                <h2 class="blog-title">OUR IMAGE COLLECTIONS</h2>
+            </div>
+
+            <div class="gallery" data-aos="fade-up" data-aos-delay="150"></div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.js"></script>
+
+        <script>
+            const itemData = [
+                { img: 'img/A cute white _koala_ 3D mascot character with pink cheeks, big round ears, and a pastel bow, gently picking up a tiny koala hoodie and a baby bodysuit, checking the soft fabric and smiling. The koala is inside the _s.png', title: 'Breakfast', rows: 2, cols: 2 },
+                { img: 'img/catogery kid.png', title: 'Burger' },
+                { img: 'img/catogery man.png', title: 'Camera' },
+                { img: 'img/PC_2024_DecemberContent_-038.jpeg', title: 'Coffee', cols: 2 },
+                { img: 'img/PC_2024_DecemberContent_-005.jpeg', title: 'Hats', cols: 2 },
+                { img: 'img/PC_2024_DecemberContent_-011.jpeg', title: 'Honey', rows: 2, cols: 2 },
+                { img: 'img/PC_2024_DecemberContent_-024.jpeg', title: 'Basketball' },
+                { img: 'img/PC_2024_DecemberContent_-027.jpeg', title: 'Fern' },
+            ];
+
+            const gallery = document.querySelector('.gallery');
+
+            itemData.forEach((item, index) => {
+                const div = document.createElement('div');
+                div.className = 'gallery-item';
+
+                div.style.gridColumn = `span ${item.cols || 1}`;
+                div.style.gridRow = `span ${item.rows || 1}`;
+                div.dataset.index = index;
+
+                div.innerHTML = `<img src="${item.img}" alt="${item.title}">`;
+                gallery.appendChild(div);
+
+                div.addEventListener("click", () => {
+                    const instance = basicLightbox.create(`
+                    <img src="${item.img}" width="100%" />
+                `);
+                    instance.show();
+                });
+            });
+        </script>
+    </section>
+    <!-- GALLERY SECTION ENDS -->
+
+    <!-- GALLERY SECTION ENDS -->
+
+
+
+
+
+
+
+    <!-- FOOTER START -->
+    <footer class="kiki-footer text-white">
+        <!-- Decorative BG images -->
+        <!-- <img src="img/toy 7.webp" class="cat-decors star-1">
+        <img src="img/toy 4.png" class="cat-decors blob-1">
+        <img src="img/teddy.webp" class="cat-decors bubble-1">
+        <img src="/img/squiggle.png" class="cat-decors squiggle-1">
+        <img src="/img/star.png" class="cat-decors star-2">
+        <img src="/img/blob.png" class="cat-decors blob-2">
+ -->
+
+        <div class="container">
+            <div class="footer-links d-flex flex-wrap gap-5 justify-content-between">
+                <!-- LOGO + SOCIAL -->
+                <div class="footer-col" style="flex: 1 1 290px">
+                    <div class="logo_descritpion">
+                        <!-- LOGO -->
+                        <a href="index.html">
+                            <img src="img/logo2.png" alt="Footer Logo" class="img-fluid mb-4"
+                                style="max-width: 120px" />
+                        </a>
+
+                        <!-- LOGO Desc -->
+                        <div class="logo-desc">
+                            <p>
+                                Kiki Koala Cafe is a welcoming spot that invites walk-ins every day, making it easy to
+                                drop by whenever you're in the mood for a delightful experience.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-3 mt-2">
+                        <a href="https://www.facebook.com/kikikoalaaus/ " class="kiki-social">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="kiki-social">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.instagram.com/kikikoala.co/?hl=en" class="kiki-social">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 1 -->
+                <div class="footer-col" style="flex: 1 1 180px">
+                    <div class="title mb-3 text-start">Working Hours</div>
+                    <ul class="list-unstyled footer-list">
+                        <li>Sun(11 am–4 pm)</li>
+                        <!-- <li>11 am–4 pm</li> -->
+                        <li>Mon-Thu(8:30 am-8 pm)</li>
+                        <!-- <li>8:30 am-8 pm</li> -->
+                        <li>Fri & Sat(8:30 am-9 pm)</li>
+                        <!-- <li>8:30 am-9 pm</li> -->
+                    </ul>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="footer-col" style="flex: 1 1 180px">
+                    <div class="title mb-3 text-start">Navigation</div>
+                    <ul class="list-unstyled footer-list">
+                        <li><a href="#">Search</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Shopping Policy</a></li>
+                        <li><a href="#">Terms and Conditions</a></li>
+                        <!-- <li><a href="#">Napery</a></li> -->
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="footer-col" style="flex: 1 1 180px">
+                    <div class="title mb-3 text-start">Explore</div>
+                    <ul class="list-unstyled footer-list">
+                        <li><a href="#">Kids</a></li>
+                        <li><a href="#">Man</a></li>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">Foods & Drinks</a></li>
+                        <li><a href="#">Napery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="footer-col" style="flex: 1 1 220px">
+                    <!-- <div class="title mb-3 text-start">Address</div>
+                    <ul class="list-unstyled footer-list">
+                        <li><a href="#">Paradise Centre, Goldcoast</a></li>
+                    </ul> -->
+                    <h5 class="title mb-3 text-start">Contacts</h5>
+                    <ul class="list-unstyled footer-list">
+                        <li><i class="fas fa-phone"></i> <a href="tel:0435 785 394">0435 785 394</a></li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@wajoacobs.com">info@wajoacobs.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:Kikikoalaaustralia@gmail.com">Kikikoalaaustralia@gmail.com</a>
+                        </li>
+                        <li><i class="fas fa-map-marker-alt"></i> <a href="#">Paradise Centre, Goldcoast</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- line -->
+        <div class="line"></div>
+
+        <!-- Footer Last -->
+        <div class="container footer-last">
+            <p class="mb-0">
+                &copy; <span id="currentYear"></span> KiKi Koala. All rights reserved. By
+                <a href="https://murphystechnology.com/" target="_blank" rel="noopener noreferrer">Murphy's
+                    Technology</a>
+            </p>
+
+            <div class="footer-paymant"><img src="img/payment method.png" alt="" /></div>
+        </div>
+    </footer>
+    <!-- FOOTER END -->
+
+    <script>
+        document.getElementById("currentYear").textContent = new Date().getFullYear();
+    </script>
+
+    <!-- Bootstrap JS + Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+
+    <script src="script.js"></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        const swiper = new Swiper(".productSwiper", {
+            slidesPerView: 1.2,
+            spaceBetween: 20,
+            loop: true,
+            centeredSlides: false,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+
+            breakpoints: {
+                576: { slidesPerView: 2 },
+                768: { slidesPerView: 3 },
+                992: { slidesPerView: 4 },
+            },
+        });
+    </script>
+
+    <!-- jQuery CDN (must load before Owl Carousel) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Owl Carousel JS CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <!-- Your Owl Carousel Initialization -->
+    <script>
+        $(document).ready(function () {
+            $(".owl-carousel").owlCarousel({
+                loop: true,
+                margin: 20,
+                nav: true,
+                dots: false,
+                autoplay: true,
+                autoplayTimeout: 3000,
+                autoplayHoverPause: true,
+                responsive: {
+                    0: { items: 1 },
+                    600: { items: 2 },
+                    992: { items: 4 },
+                },
+            });
+        });
+    </script>
+
+    <!-- Splide JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            new Splide("#splideTest", {
+                type: "loop",
+                gap: "20px",
+                perPage: 3,
+                perMove: 1,
+                autoplay: true,
+                pauseOnHover: true,
+                arrows: true,
+                pagination: false,
+                breakpoints: {
+                    992: { perPage: 2 },
+                    768: { perPage: 1 },
+                },
+            }).mount();
+        });
+    </script>
+
+
+
+
+    <script>
+        ///////////////////////////////////////
+        // 1) LENIS — SMOOTH SCROLLING ENGINE
+        ///////////////////////////////////////
+
+        // const lenis = new Lenis({
+        //     duration: 1.2,
+        //     easing: (t) => 1 - Math.pow(1 - t, 2),
+        //     smooth: true,
+        //     smoothTouch: true
+        // })
+
+        // function raf(time){
+        //     lenis.raf(time)
+        //     requestAnimationFrame(raf)
+        // }
+        // requestAnimationFrame(raf)
+
+        ///////////////////////////////////////
+        // 2) ANIMATE ELEMENTS ON SCROLL
+        ///////////////////////////////////////
+
+        const reveals = document.querySelectorAll('.reveal');
+        const revealOptions = { threshold: 0.2 }
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in');
+                }
+            })
+        }, revealOptions);
+
+        reveals.forEach(el => {
+            revealObserver.observe(el);
+        });
+
+        ///////////////////////////////////////
+        // 3) SCROLL PROGRESS INDICATOR
+        ///////////////////////////////////////
+
+        const progressBar = document.getElementById('progress');
+
+        document.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const maxHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const percentage = (scrollTop / maxHeight) * 100;
+            progressBar.style.width = percentage + '%';
+        })
+    </script>
+
+
+
+
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000, // animation duration in ms
+            easing: 'ease-in-out', // easing for animations
+            once: true, // whether animation should happen only once
+            mirror: false // whether elements animate out while scrolling past
+        });
+    </script>
+
+</body>
+
+</html>

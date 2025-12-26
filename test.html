@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Smooth Webflow Scroll Demo</title>
+
+    <!-- Inter font from CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- LENIS SMOOTH SCROLL CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+
+    <style>
+        :root { --accent:#0B3D91; }
+        *{ margin:0;padding:0;box-sizing:border-box }
+        body{
+            font-family:'Inter';
+            background:#fff;
+            color:#111;
+        }
+
+        .progress{
+            position:fixed;
+            top:0;
+            left:0;
+            height:4px;
+            background:var(--accent);
+            width:0%;
+            z-index:9999;
+        }
+
+        .nav{
+            position:fixed;
+            right:24px;
+            top:24px;
+            z-index:1000;
+            background:rgba(255,255,255,0.6);
+            backdrop-filter:blur(8px);
+            padding:8px 12px;
+            border-radius:12px;
+            display:flex;
+            gap:8px;
+        }
+
+        .nav a{
+            font-weight:600;
+            font-size:14px;
+            text-decoration:none;
+            color:var(--accent);
+            padding:6px 8px;
+            border-radius:8px;
+        }
+
+        section{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:32px;
+            font-weight:700;
+        }
+
+        .hero{ background:#e1ebff; }
+        .story{ background:#f5f7ff; }
+        .features{ background:#eaf8ff; }
+        .cta{ background:#f4f7fb; }
+
+        .reveal{
+            opacity:0;
+            transform:translateY(30px);
+            transition:all .9s cubic-bezier(.17,.67,.35,1);
+        }
+        .reveal.in{
+            opacity:1;
+            transform:translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="progress" id="progress"></div>
+
+    <nav class="nav">
+        <a href="#hero">Home</a>
+        <a href="#story">Story</a>
+        <a href="#features">Features</a>
+        <a href="#cta">Get Started</a>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="reveal">Smooth Scroll Like Webflow ✨</div>
+    </section>
+
+    <section id="story" class="story">
+        <div class="reveal">Scroll Feels Soft + Elastic</div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="reveal">Easing & Motion Like UI-UX Pro</div>
+    </section>
+
+    <section id="cta" class="cta">
+        <div class="reveal">That's the Webflow Feeling 🙌</div>
+    </section>
+
+    <script>
+        ///////////////////////////////////////
+        // 1) LENIS — SMOOTH SCROLLING ENGINE
+        ///////////////////////////////////////
+
+        const lenis = new Lenis({
+            duration: 1.2,
+            easing: (t) => 1 - Math.pow(1 - t, 2), // Very Webflow-like
+            smooth: true,
+            smoothTouch: true
+        })
+
+        function raf(time){
+            lenis.raf(time)
+            requestAnimationFrame(raf)
+        }
+        requestAnimationFrame(raf)
+
+        ///////////////////////////////////////
+        // 2) ANIMATE ELEMENTS ON SCROLL
+        ///////////////////////////////////////
+
+        const reveals = document.querySelectorAll('.reveal');
+        const revealOptions = { threshold: 0.2 }
+
+        const revealObserver = new IntersectionObserver((entries)=>{
+            entries.forEach(entry=>{
+                if(entry.isIntersecting){
+                    entry.target.classList.add('in');
+                }
+            })
+        }, revealOptions);
+
+        reveals.forEach(el=>{
+            revealObserver.observe(el);
+        });
+
+        ///////////////////////////////////////
+        // 3) SCROLL PROGRESS INDICATOR
+        ///////////////////////////////////////
+
+        const progressBar = document.getElementById('progress');
+
+        document.addEventListener('scroll', ()=>{
+            const scrollTop = window.scrollY;
+            const maxHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const percentage = (scrollTop / maxHeight) * 100;
+            progressBar.style.width = percentage + '%';
+        })
+    </script>
+
+</body>
+</html>

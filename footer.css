@@ -1,0 +1,131 @@
+/* Footer Background */
+.footer-links {
+  padding: 40px 20px;
+}
+
+.line-border {
+  border: 1px solid #b5006d;
+  position: relative; 
+  overflow: hidden;
+}
+
+
+.cat-decor {
+  position: absolute;
+  opacity: 0.18;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+.star-1 { top: 80px; left: 100px; width: 70px; }
+.star-2 { top: 200px; right: 180px; width: 90px; }
+.blob-1 { top: -40px; right: -50px; width: 300px; }
+.blob-2 { bottom: -40px; left: -60px; width: 260px; }
+.bubble-1 { bottom: 120px; right: 80px; width: 70px; }
+.squiggle-1 { top: 320px; left: 260px; width: 160px; }
+
+
+
+
+
+.kiki-footer {
+  background-color: #ffe6f0;
+}
+
+.kiki-footer .title {
+  font-size: 24px;
+  font-weight: 500;
+  color: #b5006d;
+  font-family: "Fredoka", sans-serif;
+}
+
+.kiki-footer .logo_descritpion {
+}
+
+.kiki-footer .logo_descritpion .logo-desc p {
+  color: #b5006d;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Fredoka", sans-serif;
+}
+
+.footer-list {
+  text-align: start;
+  color: #b5006d;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  /* border: 2px solid red; */
+}
+
+/* Footer Links */
+.footer-list li a {
+  color: #b5006d;
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+  transition: 0.3s;
+  font-family: "Fredoka", sans-serif;
+}
+
+.footer-list li a:hover {
+  color: var(--primary);
+  font-weight: 400;
+  text-decoration: underline;
+}
+
+/* Social Icons */
+.kiki-social {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background: rgba(181, 0, 109, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: var(--primary);
+  transition: 0.3s;
+}
+
+.kiki-social:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.footer-paymant img {
+  width: 300px;
+  height: auto;
+}
+
+/* Mobile spacing fix */
+@media (max-width: 576px) {
+  .footer-list li a {
+    font-size: 0.95rem;
+  }
+}
+
+.line {
+  border: 0.5px solid #b5006d;
+  margin-bottom: 20px;
+}
+
+.footer-last {
+  padding: 0 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-bottom: 20px;
+}
+
+.footer-last p {
+  color: #b5006d;
+  font-family: "Fredoka", sans-serif;
+}
+
+.footer-last p a {
+  text-decoration: none;
+  color: #b5006d;
+  font-weight: 500;
+}

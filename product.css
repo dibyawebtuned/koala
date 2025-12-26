@@ -1,0 +1,252 @@
+/* PRODUCT CARD - NEW STYLE LIKE YOUR REFERENCE */
+
+.product-section {
+  padding: 60px 40px;
+  text-align: center;
+  /* border: 4px solid red; */
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.product-section span {
+  /* font-size: 18px; */
+  font-size: 50px;
+  color: var(--primary);
+  text-align: center;
+  /* font-family: "Playwrite AU SA", cursive; */
+  font-family: "Chewy", system-ui;
+}
+
+.product-section h2 {
+  /* font-size: 40px; */
+  font-size: 18px;
+  color: var(--blue);
+  /* color: #6b7280; */
+  text-align: center;
+  font-weight: 400;
+  font-family: "Fredoka", sans-serif;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid #eee;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.06);
+  transition: 0.25s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image area */
+.product-image-wrap {
+  background: #f8f8fc;
+  padding: 18px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-image-wrap img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* Title & description */
+/* .product-title {
+  font-size: 22px!;
+  font-weight: 400;
+  margin-top: 14px;
+  color: #222;
+  font-family: "Fredoka", sans-serif;
+} */
+
+.product-desc {
+  color: #777;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Price at right */
+.price-tag {
+  float: right;
+  font-weight: 700;
+  color: #222;
+  margin-top: -25px;
+}
+
+/* Buttons row */
+.product-buttons {
+  display: flex;
+  align-items: center;
+  margin-top: 12px;
+  gap: 12px;
+}
+
+/* Wishlist heart */
+.wishlist-btn {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  background: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.wishlist-btn i {
+  font-size: 20px;
+  color: #ff7aa8;
+}
+
+/* Active heart when clicked */
+.wishlist-active {
+  background: #ff7aa81a;
+  border-color: #ff7aa8;
+}
+
+/* Add to cart button */
+.add-cart-btn {
+  flex: 1;
+  background: #4d62ff;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.add-cart-btn:hover {
+  opacity: 0.85;
+}
+
+/* ================================
+   PERFECT PRODUCT CARD LAYOUT
+   ================================ */
+
+.product-card {
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid #f1f1f1;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.06);
+  transition: 0.25s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  margin: 5px;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Image container exactly like reference */
+.product-image-wrap {
+  background: #f6f6fc;
+  border-radius: 15px;
+  padding: 10px;
+  width: 100%;
+  height: 260px;
+  /* PERFECT HEIGHT */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-image-wrap img {
+  max-height: 200px;
+  object-fit: contain;
+}
+
+/* Title */
+.product-title {
+  /* border: 2px solid green; */
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 16px;
+  margin-bottom: 25px;
+  color: var(--primary);
+  font-family: "Fredoka", sans-serif;
+}
+
+/* Price (exact right-side floating style) */
+.price-tag {
+  float: right;
+  margin-top: -24px;
+  font-size: 20px;
+  color: #303030;
+  font-family: "Chewy", system-ui;
+}
+
+/* Description */
+.product-desc {
+  font-size: 15px;
+  color: #666;
+  margin-top: 6px;
+  line-height: 1.3;
+  font-family: "Fredoka", sans-serif;
+}
+
+/* Buttons */
+.product-buttons {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Wishlist heart */
+.wishlist-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: transparent;
+  display: flex;
+  border: none;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.wishlist-btn i {
+  font-size: 22px;
+  color: var(--text-main);
+}
+
+/* Active pink heart */
+.wishlist-active i {
+  color: var(--primary);
+}
+
+/* Add to cart button */
+.add-cart-btn {
+  flex: 1;
+  background: var(--text-muted);
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 12px;
+  transition: 0.25s;
+}
+
+.add-cart-btn:hover {
+  background: var(--blue);
+}
+
+/* PRODUCT SHOWCASE SECTION CSS ENDS HERE  */
